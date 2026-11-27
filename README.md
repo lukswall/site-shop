@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="./public/logo-horizontal-cruzzz.png" alt="Barbearia Cruzzz" width="420" />
 </p>
@@ -15,6 +16,12 @@
   <img alt="npm" src="https://img.shields.io/badge/npm-package%20manager-CB3837?logo=npm" />
 </p>
 
+<p align="center">
+  <a href="https://site-shop-alpha.vercel.app/">
+    <img src="https://img.shields.io/badge/Acessar%20projeto-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar projeto na Vercel" />
+  </a>
+</p>
+
 ## Sobre o projeto
 
 Este projeto é uma loja-vitrine responsiva criada para a **Barbearia Cruzzz**. O cliente pode explorar o catálogo, filtrar os produtos, montar uma sacola e enviar o pedido completo pelo WhatsApp. A confirmação, o pagamento e a entrega são combinados diretamente com a barbearia.
@@ -22,6 +29,12 @@ Este projeto é uma loja-vitrine responsiva criada para a **Barbearia Cruzzz**. 
 O catálogo reúne produtos próprios da marca e perfumes importados em uma interface inspirada em barbearias clássicas, com tons de preto, marfim e dourado.
 
 > Projeto demonstrativo para estudo. Os preços são ilustrativos e as marcas citadas pertencem aos seus respectivos titulares.
+
+## Demonstração
+
+O projeto está publicado na Vercel e pode ser acessado pelo link:
+
+🔗 [Acessar Barbearia Cruzzz](https://site-shop-alpha.vercel.app/)
 
 ## Funcionalidades
 
@@ -45,6 +58,7 @@ O catálogo reúne produtos próprios da marca e perfumes importados em uma inte
 | [Motion](https://motion.dev/) | Animações e transições |
 | [Lucide React](https://lucide.dev/) | Ícones da interface |
 | [Oxlint](https://oxc.rs/docs/guide/usage/linter.html) | Análise estática do código |
+| [Vercel](https://vercel.com/) | Hospedagem e deploy |
 | npm | Dependências e scripts |
 
 ## Como executar
@@ -57,7 +71,7 @@ O catálogo reúne produtos próprios da marca e perfumes importados em uma inte
 ### Instalação
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/lukswall/site-shop.git
 cd site-shop
 npm install
 npm run dev
@@ -146,7 +160,8 @@ site-shop/
 - Não utiliza banco de dados ou painel administrativo;
 - Os produtos são editados diretamente no código;
 - A sacola existe apenas durante a sessão atual do navegador;
-- O WhatsApp configurado inicialmente é demonstrativo e deve ser substituído.
+- O WhatsApp configurado inicialmente é demonstrativo e deve ser substituído;
+- Ainda não possui testes automatizados.
 
 ## Licença e uso
 
